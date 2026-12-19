@@ -1,16 +1,11 @@
 {
   "source": "ComEd 5-minute pricing API",
   "source_url": "https://hourlypricing.comed.com/api?type=5minutefeed&format=json",
-  "updated_at": "2026-12-19T15:54:55.990725+00:00",
-  "coverage_start": "2026-10-20T16:50:00+00:00",
+  "updated_at": "2026-12-19T19:26:05.812700+00:00",
+  "coverage_start": "2026-10-20T21:40:00+00:00",
   "coverage_end": "2026-12-19T15:45:00+00:00",
-  "item_count": 6702,
+  "item_count": 6701,
   "items": [
-    {
-      "millisUTC": "1792515000000",
-      "ts_utc": "2026-10-20T16:50:00+00:00",
-      "price": 3.3
-    },
     {
       "millisUTC": "1792532400000",
       "ts_utc": "2026-10-20T21:40:00+00:00",
